@@ -1,0 +1,120 @@
+.benefits {
+    width: 100%;
+    max-width: 100%;
+    background-color: #fff;
+    padding: 38px 7%;
+    border-bottom: 1px solid #eeeae2;
+    box-sizing: border-box;
+  }
+  
+  .benefits-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+  
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+    gap: 20px;
+    box-sizing: border-box;
+  }
+  
+  .benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+  
+  .benefit-content {
+    min-width: 0;
+  }
+  
+  .benefit-content h3,
+  .benefit-content p {
+    overflow-wrap: break-word;
+  }
+  
+  .benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+  }
+  
+  .benefit-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    color: #C5A46D;
+    background-color: #FAF9F6;
+    border-radius: 50%;
+  
+    transition: all 0.3s ease;
+  }
+  
+  .benefit-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .benefit-item:hover .benefit-icon {
+    background-color: #C5A46D;
+    color: #fff;
+  }
+  
+  .benefit-content h3 {
+    color: #252A35;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  
+  .benefit-content p {
+    color: #929087;
+    font-size: 11px;
+    line-height: 1.6;
+    margin: 0;
+  }
+  
+  /* Tablet */
+  
+  @media (max-width: 1000px) {
+    .benefits {
+      padding: 35px 5%;
+    }
+  
+    .benefits-container {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 30px;
+    }
+  }
+  
+  /* Mobile */
+  @media (max-width: 1000px) {
+    .benefits {
+      padding: 35px 5%;
+    }
+  
+    .benefits-container {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  
+  @media (max-width: 550px) {
+    .benefits {
+      padding: 35px 6%;
+    }
+  
+    .benefits-container {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 25px;
+    }
+  }
+  
+  
