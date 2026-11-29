@@ -1,8 +1,7 @@
 import ProductCard from "../ProductCard/ProductCard";
-import { products } from "../../../data/product";
 import "./ProductGrid.css";
 
-function ProductGrid() {
+function ProductGrid({products}) {
   return (
     <div className="product-grid">
 

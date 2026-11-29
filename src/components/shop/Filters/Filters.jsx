@@ -1,9 +1,16 @@
-import { useState } from "react";
 import { categories, colors } from "../../../data/filterOptions";
 import "./Filters.css";
 
-function Filters() {
-  const [price, setPrice] = useState(250);
+function Filters({
+  selectedCategories ,
+  setSelectedCategories ,
+  selectedColors ,
+  setSelectedColors,
+  maxPrice,
+  setMaxPrice,
+  inStockOnly,
+  setInStockOnly,
+}) {
 
   return (
     <aside className="filters">
@@ -21,13 +28,13 @@ function Filters() {
           type="range"
           min="0"
           max="500"
-          value={price}
-          onChange={(e) => setPrice(Number(e.target.value))}
+          value={maxPrice}
+          onChange={(e) => setMaxPrice(Number(e.target.value))}
         />
 
         <div className="price-values">
           <span>$0</span>
-          <span>${price}</span>
+          <span>${maxPrice}</span>
           <span>$500</span>
         </div>
       </section>
@@ -43,6 +50,14 @@ function Filters() {
                 type="checkbox"
                 name="category"
                 value={category}
+                checked={selectedCategories.includes(category)}
+                onChange={(event) => {
+                  event.target.checked ? 
+                  setSelectedCategories([...selectedCategories,category]) :
+                  setSelectedCategories(
+                    selectedCategories.filter((item) => item !== category)
+                  )
+                }}
               />
               <span>{category}</span>
             </label>
@@ -61,6 +76,13 @@ function Filters() {
                 type="checkbox"
                 name="color"
                 value={color.name}
+                checked={selectedColors.includes(color.name)}
+                onChange={(event) => {
+                  event.target.checked ? setSelectedColors([...selectedColors,color.name]) :
+                  setSelectedColors(
+                    selectedColors.filter((item) => item !== color.name)
+                  )
+                }}
               />
 
               <span
@@ -79,7 +101,12 @@ function Filters() {
         <h3>Availability</h3>
 
         <label className="filter-option">
-          <input type="checkbox" name="availability" />
+          <input type="checkbox" name="availability" 
+          checked={inStockOnly}
+          onChange={(event) => 
+            event.target.checked ? setInStockOnly(true) : setInStockOnly(false)
+          }
+          />
           <span>In stock only</span>
         </label>
       </section>
