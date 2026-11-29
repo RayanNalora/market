@@ -1,43 +1,161 @@
 export const products = [
-    {
-      id: 1,
-      name: "Wireless Headphones",
-      price: 89.99,
-      image:
-        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
-      colors: ["#252A35", "#C5A46D", "#D8D8D8"],
-    },
-    {
-      id: 2,
-      name: "Smart Watch",
-      price: 129.99,
-      image:
-        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
-      colors: ["#252A35", "#A5A18F", "#C5A46D"],
-    },
-    {
-      id: 3,
-      name: "Wireless Earbuds",
-      price: 59.99,
-      image:
-        "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&auto=format&fit=crop&q=80",
-      colors: ["#FFFFFF", "#252A35"],
-    },
-    {
-      id: 4,
-      name: "Bluetooth Speaker",
-      price: 74.99,
-      image:
-        "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&auto=format&fit=crop&q=80",
-      colors: ["#252A35", "#C5A46D", "#A5A18F"],
-    },
-    {
-      id: 5,
-      name: "Power Bank",
-      price: 39.99,
-      image:
-        "https://images.unsplash.com/photo-1609592806596-b43bada0f1c3?w=600&auto=format&fit=crop&q=80",
-      colors: ["#252A35", "#FFFFFF"],
-    },
-  ];
-  
+  {
+    id: 1,
+    name: "Wireless Headphones",
+    category: "Headphones",
+    price: 89.99,
+    oldPrice: 119.99,
+    image:
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+    colors: ["#252A35", "#C5A46D", "#D8D8D8"],
+    colorNames: ["Black", "Gold", "Silver"],
+    rating: 4.8,
+    reviews: 124,
+    badge: "Best Seller",
+    inStock: true,
+  },
+
+  {
+    id: 2,
+    name: "Smart Watch Series 9",
+    category: "Wearables",
+    price: 129.99,
+    oldPrice: null,
+    image:
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+    colors: ["#252A35", "#A5A18F", "#C5A46D"],
+    colorNames: ["Black", "Gray", "Gold"],
+    rating: 4.6,
+    reviews: 86,
+    badge: null,
+    inStock: true,
+  },
+
+  {
+    id: 3,
+    name: "Wireless Earbuds Pro",
+    category: "Earbuds",
+    price: 59.99,
+    oldPrice: 79.99,
+    image:
+      "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&auto=format&fit=crop&q=80",
+    colors: ["#FFFFFF", "#252A35"],
+    colorNames: ["White", "Black"],
+    rating: 4.9,
+    reviews: 215,
+    badge: "Sale",
+    inStock: true,
+  },
+
+  {
+    id: 4,
+    name: "Portable Bluetooth Speaker",
+    category: "Speakers",
+    price: 74.99,
+    oldPrice: null,
+    image:
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&auto=format&fit=crop&q=80",
+    colors: ["#252A35", "#C5A46D", "#A5A18F"],
+    colorNames: ["Black", "Gold", "Gray"],
+    rating: 4.7,
+    reviews: 98,
+    badge: "Best Seller",
+    inStock: true,
+  },
+
+  {
+    id: 5,
+    name: "Fast Charging Power Bank",
+    category: "Accessories",
+    price: 39.99,
+    oldPrice: 49.99,
+    image:
+      "https://images.unsplash.com/photo-1609592806596-b43bada0f1c3?w=600&auto=format&fit=crop&q=80",
+    colors: ["#252A35", "#FFFFFF"],
+    colorNames: ["Black", "White"],
+    rating: 4.5,
+    reviews: 64,
+    badge: "Sale",
+    inStock: true,
+  },
+
+  {
+    id: 6,
+    name: "Premium Studio Headphones",
+    category: "Headphones",
+    price: 149.99,
+    oldPrice: null,
+    image:
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&auto=format&fit=crop&q=80",
+    colors: ["#252A35", "#FFFFFF"],
+    colorNames: ["Black", "White"],
+    rating: 4.9,
+    reviews: 176,
+    badge: "New",
+    inStock: true,
+  },
+
+  {
+    id: 7,
+    name: "Minimal Wireless Earbuds",
+    category: "Earbuds",
+    price: 49.99,
+    oldPrice: null,
+    image:
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+    colors: ["#FFFFFF", "#252A35", "#D99AA8"],
+    colorNames: ["White", "Black", "Rose"],
+    rating: 4.4,
+    reviews: 52,
+    badge: null,
+    inStock: true,
+  },
+
+  {
+    id: 8,
+    name: "Smart Fitness Watch",
+    category: "Wearables",
+    price: 99.99,
+    oldPrice: 129.99,
+    image:
+      "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&auto=format&fit=crop&q=80",
+    colors: ["#252A35", "#315B9A", "#C5A46D"],
+    colorNames: ["Black", "Blue", "Gold"],
+    rating: 4.6,
+    reviews: 109,
+    badge: "Sale",
+    inStock: false,
+  },
+
+  {
+    id: 9,
+    name: "Compact Bluetooth Speaker",
+    category: "Speakers",
+    price: 54.99,
+    oldPrice: null,
+    image:
+      "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600&auto=format&fit=crop&q=80",
+    colors: ["#252A35", "#C0392B", "#315B9A"],
+    colorNames: ["Black", "Red", "Blue"],
+    rating: 4.5,
+    reviews: 73,
+    badge: null,
+    inStock: true,
+  },
+
+  {
+    id: 10,
+    name: "Wireless Charging Pad",
+    category: "Accessories",
+    price: 29.99,
+    oldPrice: 39.99,
+    image:
+      "https://images.unsplash.com/photo-1618577608401-189f4c7c6e5a?w=600&auto=format&fit=crop&q=80",
+    colors: ["#FFFFFF", "#252A35"],
+    colorNames: ["White", "Black"],
+    rating: 4.7,
+    reviews: 91,
+    badge: "Sale",
+    inStock: true,
+  },
+];

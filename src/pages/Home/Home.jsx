@@ -11,7 +11,7 @@ function Home() {
     <div>
       <Hero/>
       <Benefits/>
-      <NewArrivals products={products}/>
+      <NewArrivals products={products.slice(0,5)}/>
       <PromotionalBanners/>
       <PromotionalFeatures features={features}/>
     </div>

@@ -1,0 +1,68 @@
+.shop-header {
+    width: 100%;
+    padding: 30px 6.5% 25px;
+    background-color: #FAF9F6;
+    box-sizing: border-box;
+  }
+  
+  /* Breadcrumb */
+  
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #A5A18F;
+    font-size: 12px;
+    margin: 0 0 20px;
+  }
+  
+  .breadcrumb a {
+    color: #A5A18F;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .breadcrumb a:hover {
+    color: #C5A46D;
+  }
+  
+  /* Page Title */
+  
+  .shop-header h1 {
+    color: #252A35;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    letter-spacing: -0.5px;
+  }
+  
+  /* Description */
+  
+  .shop-description {
+    color: #888477;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+  }
+  
+  /* Mobile */
+  
+  @media (max-width: 600px) {
+    .shop-header {
+      padding: 25px 5% 20px;
+    }
+  
+    .breadcrumb {
+      font-size: 11px;
+      margin-bottom: 15px;
+    }
+  
+    .shop-header h1 {
+      font-size: 23px;
+    }
+  
+    .shop-description {
+      font-size: 12px;
+    }
+  }
+  

@@ -17,22 +17,28 @@ const router = createBrowserRouter([
         element: <Home />
       },
       {
-        index: "shop" ,
+        path: "/shop" ,
         element: <Shop />
+        
+        
       },
       {
-        index: "about" ,
+        path: "/about" ,
         element: <About />
       },
       {
-        index: "content" ,
+        path: "/content" ,
         element: <Content />
       },
     ]
   },
-])
+],{
+  basename:"/market"
+}
+)
+
   return (
-    <>
+    < >
     <RouterProvider router={router} />
 
     </>
