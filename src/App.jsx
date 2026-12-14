@@ -3,6 +3,8 @@ import MainLayout from './layouts/MainLayout'
 import About from './pages/About/About'
 import Content from './pages/Content/Content'
 import Home from './pages/Home/Home'
+import Login from './pages/Login/Login'
+
 import Shop from './pages/Shop/Shop'
 import { createBrowserRouter , RouterProvider } from "react-router-dom"
 
@@ -19,8 +21,6 @@ const router = createBrowserRouter([
       {
         path: "/shop" ,
         element: <Shop />
-        
-        
       },
       {
         path: "/about" ,
@@ -29,6 +29,10 @@ const router = createBrowserRouter([
       {
         path: "/content" ,
         element: <Content />
+      },
+      {
+        path: "/login" ,
+        element: <Login/>
       },
     ]
   },
