@@ -2,6 +2,7 @@ import './App.css'
 import MainLayout from './layouts/MainLayout'
 import About from './pages/About/About'
 import Content from './pages/Content/Content'
+import CreateAccount from './pages/CreateAcount/CreateAcount'
 import Home from './pages/Home/Home'
 import Login from './pages/Login/Login'
 
@@ -34,6 +35,10 @@ const router = createBrowserRouter([
         path: "/login" ,
         element: <Login/>
       },
+      {
+        path:'/create-account' ,
+        element : <CreateAccount/>
+      }
     ]
   },
 ],{
